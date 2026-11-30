@@ -32,6 +32,7 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - [apigatewayv2](#apigatewayv2)
 - [apiportal](#apiportal)
 - [appconfig](#appconfig)
+- [appconfigcloudextension](#appconfigcloudextension)
 - [appconfigdata](#appconfigdata)
 - [appfabric](#appfabric)
 - [appflow](#appflow)
@@ -41,6 +42,7 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - [application-signals](#application-signals)
 - [applicationcostprofiler](#applicationcostprofiler)
 - [appmesh](#appmesh)
+- [appmonetization](#appmonetization)
 - [apprunner](#apprunner)
 - [appstream](#appstream)
 - [appsync](#appsync)
@@ -53,6 +55,7 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - [autoscaling-plans](#autoscaling-plans)
 - [b2bi](#b2bi)
 - [backup](#backup)
+- [backup-external](#backup-external)
 - [backup-gateway](#backup-gateway)
 - [backupsearch](#backupsearch)
 - [batch](#batch)
@@ -85,6 +88,7 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - [cloud9](#cloud9)
 - [cloudcontrol](#cloudcontrol)
 - [clouddirectory](#clouddirectory)
+- [cloudextensions](#cloudextensions)
 - [cloudformation](#cloudformation)
 - [cloudfront](#cloudfront)
 - [cloudfront-keyvaluestore](#cloudfront-keyvaluestore)
@@ -128,6 +132,8 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - [controlcatalog](#controlcatalog)
 - [controltower](#controltower)
 - [cost-optimization-hub](#cost-optimization-hub)
+- [credentialbroker](#credentialbroker)
+- [credentialbroker-control](#credentialbroker-control)
 - [cur](#cur)
 - [customer-profiles](#customer-profiles)
 - [databrew](#databrew)
@@ -649,6 +655,17 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - ResourceNotFoundException
 - ServiceQuotaExceededException
 
+### appconfigcloudextension
+- AccessDeniedException
+- BadGatewayException
+- InternalServerException
+- LoopDetectedException
+- RequestEntityTooLargeException
+- ServiceUnavailableException
+- ThrottlingException
+- UpgradeRequiredException
+- ValidationException
+
 ### appconfigdata
 - BadRequestException
 - InternalServerException
@@ -734,6 +751,19 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - ServiceUnavailableException
 - TooManyRequestsException
 - TooManyTagsException
+
+### appmonetization
+- AccessDeniedException
+- ConflictException
+- IdempotencyConflictException
+- InternalServerException
+- InvalidConfigurationException
+- ResourceNotFoundException
+- RevisionConflictException
+- ServiceQuotaExceededException
+- ServiceUnavailableException
+- ThrottlingException
+- ValidationException
 
 ### apprunner
 - InternalServiceErrorException
@@ -858,6 +888,15 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - MissingParameterValueException
 - ResourceNotFoundException
 - ServiceUnavailableException
+
+### backup-external
+- AccessDeniedException
+- ConflictException
+- InternalServerException
+- ResourceNotFoundException
+- ServiceQuotaExceededException
+- ThrottlingException
+- ValidationException
 
 ### backup-gateway
 - AccessDeniedException
@@ -1269,6 +1308,15 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - SchemaAlreadyPublishedException
 - StillContainsLinksException
 - UnsupportedIndexTypeException
+- ValidationException
+
+### cloudextensions
+- AccessDeniedException
+- ConflictException
+- InternalServerException
+- ResourceNotFoundException
+- ServiceQuotaExceededException
+- ThrottlingException
 - ValidationException
 
 ### cloudformation
@@ -2399,6 +2447,25 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - ThrottlingException
 - ValidationException
 
+### credentialbroker
+- AccessDeniedException
+- ConflictException
+- InternalServerException
+- ResourceNotFoundException
+- ServiceQuotaExceededException
+- ServiceUnavailableException
+- ThrottlingException
+- ValidationException
+
+### credentialbroker-control
+- AccessDeniedException
+- ConflictException
+- InternalServerException
+- ResourceNotFoundException
+- ServiceQuotaExceededException
+- ThrottlingException
+- ValidationException
+
 ### cur
 - DuplicateReportNameException
 - InternalErrorException
@@ -2848,7 +2915,12 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - ValidationException
 
 ### ecr-public
+- AssociationAlreadyExistsException
+- AssociationNotFoundException
+- ConflictException
+- DeletionNotAllowedException
 - EmptyUploadException
+- EntitlementNotFoundException
 - ImageAlreadyExistsException
 - ImageDigestDoesNotMatchException
 - ImageNotFoundException
@@ -2861,6 +2933,7 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - LayerPartTooSmallException
 - LayersNotFoundException
 - LimitExceededException
+- PublisherReportNotFoundException
 - ReferencedImagesNotFoundException
 - RegistryNotFoundException
 - RepositoryAlreadyExistsException
@@ -2868,10 +2941,12 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - RepositoryNotEmptyException
 - RepositoryNotFoundException
 - RepositoryPolicyNotFoundException
+- ScanNotFoundException
 - ServerException
 - TooManyTagsException
 - UnsupportedCommandException
 - UploadNotFoundException
+- ValidationException
 
 ### ecs
 - AccessDeniedException
@@ -3175,9 +3250,13 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - ValidationException
 
 ### emr
+- AccessDeniedException
+- ConflictException
 - InternalServerError
 - InternalServerException
 - InvalidRequestException
+- ThrottlingException
+- ValidationException
 
 ### emr-containers
 - EKSRequestThrottledException
@@ -4889,6 +4968,7 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - AccessDeniedException
 - ConflictException
 - CoreNetworkPolicyException
+- DryRunOperation
 - InternalServerException
 - ResourceNotFoundException
 - ServiceQuotaExceededException
@@ -6037,6 +6117,7 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - NoSuchAnnotation
 - NoSuchBucket
 - NoSuchKey
+- NoSuchPart
 - NoSuchUpload
 - ObjectAlreadyInActiveTierError
 - ObjectNotInActiveTierError
@@ -6082,6 +6163,7 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - InternalServerErrorException
 - MethodNotAllowedException
 - NotFoundException
+- ServiceUnavailableException
 - TooManyRequestsException
 
 ### s3vectors
@@ -7209,6 +7291,7 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - OperatingSystemNotCompatibleException
 - OperationInProgressException
 - OperationNotSupportedException
+- PolicyApplyFailedException
 - ResourceAlreadyExistsException
 - ResourceAssociatedException
 - ResourceCreationFailedException
@@ -7216,6 +7299,8 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - ResourceLimitExceededException
 - ResourceNotFoundException
 - ResourceUnavailableException
+- ServiceQuotaExceededException
+- ThrottlingException
 - UnsupportedNetworkConfigurationException
 - UnsupportedWorkspaceConfigurationException
 - ValidationException
