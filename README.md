@@ -26,6 +26,7 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - [amp](#amp)
 - [amplify](#amplify)
 - [amplifybackend](#amplifybackend)
+- [amplifygen3](#amplifygen3)
 - [amplifyuibuilder](#amplifyuibuilder)
 - [apigateway](#apigateway)
 - [apigatewaymanagementapi](#apigatewaymanagementapi)
@@ -49,6 +50,7 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - [arc-region-switch](#arc-region-switch)
 - [arc-zonal-shift](#arc-zonal-shift)
 - [artifact](#artifact)
+- [assurance](#assurance)
 - [athena](#athena)
 - [auditmanager](#auditmanager)
 - [autoscaling](#autoscaling)
@@ -128,6 +130,7 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - [connecthealth](#connecthealth)
 - [connectparticipant](#connectparticipant)
 - [connectscheduling](#connectscheduling)
+- [context](#context)
 - [continuum](#continuum)
 - [controlcatalog](#controlcatalog)
 - [controltower](#controltower)
@@ -533,6 +536,7 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 ### acm-pca
 - CertificateMismatchException
 - ConcurrentModificationException
+- ConflictException
 - InvalidArgsException
 - InvalidArnException
 - InvalidNextTokenException
@@ -548,6 +552,7 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - RequestAlreadyProcessedException
 - RequestFailedException
 - RequestInProgressException
+- ResourceInUseException
 - ResourceNotFoundException
 - TooManyTagsException
 
@@ -607,6 +612,17 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - GatewayTimeoutException
 - NotFoundException
 - TooManyRequestsException
+
+### amplifygen3
+- AccessDeniedException
+- ConflictException
+- GitConnectionDisconnectedException
+- InternalServerException
+- ResourceNotFoundException
+- RoleNotAssumableException
+- ServiceQuotaExceededException
+- ThrottlingException
+- ValidationException
 
 ### amplifyuibuilder
 - InternalServerException
@@ -830,10 +846,21 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - ThrottlingException
 - ValidationException
 
+### assurance
+- AccessDeniedException
+- ConflictException
+- IntegrityException
+- InternalServerException
+- ResourceNotFoundException
+- ServiceQuotaExceededException
+- ThrottlingException
+- ValidationException
+
 ### athena
 - InternalServerException
 - InvalidRequestException
 - MetadataException
+- RangeNotSatisfiableException
 - ResourceNotFoundException
 - SessionAlreadyExistsException
 - TooManyRequestsException
@@ -2415,6 +2442,15 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - ThrottlingException
 - ValidationException
 
+### context
+- AccessDeniedException
+- ConflictException
+- InternalServerException
+- ResourceNotFoundException
+- ServiceQuotaExceededException
+- ThrottlingException
+- ValidationException
+
 ### continuum
 - AccessDeniedException
 - ConflictException
@@ -3656,6 +3692,7 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - NameConflict
 - NoSuchEntity
 - OpenIdIdpCommunicationError
+- OrganizationLevelResourcesExistException
 - OrganizationNotFoundException
 - OrganizationNotInAllFeaturesModeException
 - PasswordPolicyViolation
@@ -4190,6 +4227,8 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - ConflictException
 - EntityNotFoundException
 - ExpiredException
+- FederationSourceException
+- FederationSourceRetryableException
 - GlueEncryptionException
 - InternalServiceException
 - InvalidInputException
@@ -6907,16 +6946,22 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - IDPCommunicationError
 - IDPRejectedClaim
 - InsufficientSessionLifetime
+- InvalidAttestationDocument
 - InvalidAuthorizationMessageException
 - InvalidContextAssertion
 - InvalidIdentityToken
 - InvalidSubjectCredentials
+- InvalidWorkloadIdentityConfiguration
 - JWTPayloadSizeExceededException
+- MalformedCertificateSigningRequestException
 - MalformedPolicyDocument
 - OutboundWebIdentityFederationDisabledException
 - PackedPolicyTooLarge
 - RegionDisabledException
+- RegionalSignerUnavailableException
+- ResourceNotFoundException
 - SessionDurationEscalationException
+- SignerNotConfiguredException
 
 ### supplychain
 - AccessDeniedException
