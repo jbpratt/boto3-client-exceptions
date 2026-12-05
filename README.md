@@ -324,6 +324,7 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - [osis](#osis)
 - [outposts](#outposts)
 - [partnercentral-account](#partnercentral-account)
+- [partnercentral-analytics](#partnercentral-analytics)
 - [partnercentral-benefits](#partnercentral-benefits)
 - [partnercentral-channel](#partnercentral-channel)
 - [partnercentral-marketing](#partnercentral-marketing)
@@ -2512,6 +2513,7 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 ### customer-profiles
 - AccessDeniedException
 - BadRequestException
+- ConflictException
 - InternalServerException
 - ResourceNotFoundException
 - ThrottlingException
@@ -4570,7 +4572,14 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 ### marketplace-reporting
 - AccessDeniedException
 - BadRequestException
+- ConflictException
+- IdempotentParameterMismatchException
 - InternalServerException
+- KmsKeyAccessException
+- ResourceNotFoundException
+- S3AccessException
+- ServiceQuotaExceededException
+- ThrottlingException
 - UnauthorizedException
 
 ### marketplacecommerceanalytics
@@ -5204,6 +5213,18 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - ServiceQuotaExceededException
 - ThrottlingException
 - ValidationException
+
+### partnercentral-analytics
+- AccessDeniedException
+- BadRequestException
+- ConflictException
+- IdempotentParameterMismatchException
+- InternalServerException
+- KmsKeyAccessException
+- ResourceNotFoundException
+- S3AccessException
+- ServiceQuotaExceededException
+- TooManyRequestsException
 
 ### partnercentral-benefits
 - AccessDeniedException
