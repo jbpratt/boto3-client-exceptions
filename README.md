@@ -5165,6 +5165,7 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - InvalidResponsibilityTransferTransitionException
 - MalformedPolicyDocumentException
 - MasterCannotLeaveOrganizationException
+- OneTimePasscodeResendCooldownException
 - OrganizationNotEmptyException
 - OrganizationalUnitNotEmptyException
 - OrganizationalUnitNotFoundException
