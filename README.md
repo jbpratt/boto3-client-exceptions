@@ -431,6 +431,7 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - [sso](#sso)
 - [sso-admin](#sso-admin)
 - [sso-oidc](#sso-oidc)
+- [startups](#startups)
 - [stepfunctions](#stepfunctions)
 - [storagegateway](#storagegateway)
 - [sts](#sts)
@@ -6947,6 +6948,11 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - SlowDownException
 - UnauthorizedClientException
 - UnsupportedGrantTypeException
+
+### startups
+- AccessDeniedException
+- InternalServerException
+- ThrottlingException
 
 ### stepfunctions
 - ActivityAlreadyExists
