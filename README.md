@@ -1378,6 +1378,8 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - TokenAlreadyExistsException
 - TypeConfigurationNotFoundException
 - TypeNotFoundException
+- TypePolicyNotFoundException
+- ValidationException
 
 ### cloudfront
 - AccessDenied
