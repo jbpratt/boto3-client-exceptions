@@ -3802,6 +3802,7 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 
 ### interconnect
 - AccessDeniedException
+- ConflictException
 - InterconnectClientException
 - InterconnectServerException
 - InterconnectValidationException
