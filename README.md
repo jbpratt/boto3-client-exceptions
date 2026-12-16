@@ -102,6 +102,8 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - [cloudtrail-data](#cloudtrail-data)
 - [cloudwatch](#cloudwatch)
 - [cloudwatchomni](#cloudwatchomni)
+- [coda](#coda)
+- [coda-access](#coda-access)
 - [codeartifact](#codeartifact)
 - [codebuild](#codebuild)
 - [codecatalyst](#codecatalyst)
@@ -1694,6 +1696,21 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - PolicyTooLargeException
 - ResourceNotFoundException
 - ServiceQuotaExceededException
+- ThrottlingException
+- ValidationException
+
+### coda
+- AccessDeniedException
+- ConflictException
+- InternalServerException
+- ResourceNotFoundException
+- ServiceQuotaExceededException
+- ThrottlingException
+- ValidationException
+
+### coda-access
+- AccessDeniedException
+- InternalServerException
 - ThrottlingException
 - ValidationException
 
