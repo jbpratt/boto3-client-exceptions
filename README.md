@@ -6583,6 +6583,7 @@ except s3.exceptions.BucketAlreadyOwnedByYou:
 - BadRequestException
 - ConcurrentModificationException
 - ConflictException
+- DnsSetupNotSupportedException
 - InternalServiceErrorException
 - InvalidNextTokenException
 - LimitExceededException
